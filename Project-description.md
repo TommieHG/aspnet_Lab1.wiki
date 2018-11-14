@@ -1,6 +1,6 @@
 This project is part of a course taken at Umeå University. 
 
-It implements basic functionality in an MVC model:
+It implements basic functionality in an MVC model, using Visual Studio 2017:
 * Change routing
 * Send data: manipulate/update/calculate in controller and send back to view. Do this using ViewBag, ViewData and passing parameters.
 * Save data using Sessions or Cookies
